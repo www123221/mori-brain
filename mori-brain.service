@@ -1,0 +1,19 @@
+[Unit]
+Description=Mori Brain shared memory hub
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/mori-brain
+Environment=MORI_CONFIG=/opt/mori-brain/config.json
+ExecStart=/usr/bin/python3 /opt/mori-brain/mori_brain.py
+Restart=on-failure
+RestartSec=3
+MemoryMax=64M
+NoNewPrivileges=true
+ProtectSystem=full
+ReadWritePaths=/opt/mori-brain
+
+[Install]
+WantedBy=multi-user.target

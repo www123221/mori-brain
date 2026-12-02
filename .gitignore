@@ -1,0 +1,10 @@
+config.json
+timeline.json
+01_TIMELINE_LOG.md
+data/
+files/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log

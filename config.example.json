@@ -1,0 +1,15 @@
+{
+  "read_secret": "YOUR_READ_TOKEN_HERE",
+  "admin_secret": "YOUR_ADMIN_TOKEN_HERE",
+  "base_path": "",
+  "port": 8765,
+  "upload_dir": "/var/www/private-files",
+  "tokens": {
+    "YOUR_GEMINI_TOKEN": "Gemini",
+    "YOUR_CHATGPT_TOKEN": "ChatGPT",
+    "YOUR_CLAUDE_TOKEN": "Claude",
+    "YOUR_DEEPSEEK_TOKEN": "DeepSeek",
+    "YOUR_MUSE_TOKEN": "Muse",
+    "YOUR_USER_TOKEN": "User"
+  }
+}
